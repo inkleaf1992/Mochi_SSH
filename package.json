@@ -1,0 +1,18 @@
+{
+  "name": "mochi_ssh",
+  "version": "2.0.0",
+  "description": "Mochi_SSH · 软萌外表，认真连接（纯 Rust egui 桌面客户端）",
+  "author": "Mochi_SSH",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "cargo run -p mochi_ssh_gui",
+    "build": "cargo build --release -p mochi_ssh_gui",
+    "test": "cargo test --workspace",
+    "test:integration": "cargo test -p mochi_ssh_core --test ssh_integration -- --ignored --test-threads=1"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "ssh2": "^1.17.0"
+  }
+}

@@ -1,0 +1,15 @@
+[workspace]
+members = ["crates/mochi_ssh_core", "src/gui"]
+default-members = ["src/gui"]
+resolver = "2"
+
+[workspace.package]
+version = "2.0.0"
+edition = "2021"
+license = "MIT"
+rust-version = "1.100"
+
+[profile.release]
+codegen-units = 1
+lto = true
+strip = true

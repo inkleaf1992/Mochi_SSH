@@ -1,0 +1,11 @@
+node_modules/
+.cache/
+dist/
+data/
+test-results/
+.iosevka-release.json
+*.log
+assets/fonts/*.zip
+target/
+dist-web/
+src-tauri/gen/
